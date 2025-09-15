@@ -1,0 +1,190 @@
+/* ProductCard specific styles */
+.product-card {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-light);
+  border: 2px solid var(--border-color);
+  overflow: hidden;
+  transition: all var(--transition-normal);
+  cursor: pointer;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.product-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  opacity: 0;
+  transition: opacity var(--transition-normal);
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-heavy);
+  border-color: var(--primary-color);
+}
+
+.product-card:hover::before {
+  opacity: 1;
+}
+
+.product-card .product-link {
+  display: flex;
+  flex-direction: column;
+  height: calc(100% - 50px);
+  text-decoration: none;
+  color: inherit;
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform var(--transition-normal);
+}
+
+.product-card:hover img {
+  transform: scale(1.08);
+}
+
+.product-card-content {
+  padding: var(--spacing-lg);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  color: var(--text-light);
+  font-size: var(--font-sm);
+  font-weight: var(--weight-medium);
+  margin-bottom: var(--spacing-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  background: linear-gradient(135deg, var(--accent-sky), var(--accent-sky-light));
+  color: white;
+  border-radius: var(--radius-sm);
+  display: inline-block;
+  width: fit-content;
+}
+
+.product-card h3 {
+  font-size: var(--font-lg);
+  margin-bottom: var(--spacing-sm);
+  color: var(--text-primary);
+  line-height: 1.4;
+  flex: 1;
+  font-weight: var(--weight-semibold);
+}
+
+.price {
+  font-size: var(--font-xl);
+  font-weight: var(--weight-bold);
+  color: var(--primary-color);
+  margin-bottom: var(--spacing-sm);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  color: var(--text-secondary);
+  font-size: var(--font-sm);
+  margin-bottom: var(--spacing-sm);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  color: white;
+  border-radius: var(--radius-sm);
+  width: fit-content;
+}
+
+.product-card-actions {
+  display: flex;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-sm);
+  margin-top: auto;
+}
+
+.product-card-actions .btn {
+  flex: 1;
+  padding: var(--spacing-sm);
+  font-size: var(--font-xs);
+  font-weight: var(--weight-medium);
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  min-height: 36px;
+}
+
+.product-card-actions .btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-medium);
+}
+
+.product-card-actions .btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.product-card-actions .btn-sm {
+  font-size: var(--font-xs);
+  padding: var(--spacing-xs) var(--spacing-sm);
+}
+
+/* Category-specific styling */
+.product-card[data-category="Mobiles"] .brand {
+  background: linear-gradient(135deg, var(--product-mobile), var(--accent-sky-light));
+}
+
+.product-card[data-category="Fashion"] .brand {
+  background: linear-gradient(135deg, var(--product-fashion), #f472b6);
+}
+
+.product-card[data-category="Electronics"] .brand {
+  background: linear-gradient(135deg, var(--product-electronics), #a78bfa);
+}
+
+.product-card[data-category="Kitchen"] .brand {
+  background: linear-gradient(135deg, var(--product-kitchen), #34d399);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .product-card img {
+    height: 180px;
+  }
+  
+  .product-card-content {
+    padding: var(--spacing-md);
+  }
+  
+  .product-card h3 {
+    font-size: var(--font-md);
+  }
+  
+  .price {
+    font-size: var(--font-lg);
+  }
+  
+  .product-card-actions {
+    flex-direction: column;
+    gap: var(--spacing-xs);
+  }
+  
+  .product-card-actions .btn {
+    width: 100%;
+  }
+}

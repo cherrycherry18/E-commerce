@@ -1,0 +1,151 @@
+/* CSS Variables for consistent theming */
+:root {
+  /* Global Background */
+  --site-bg: whitesmoke;
+
+  /* Greens */
+  --green-700: #15803d;
+  --green-600: #16a34a; /* primary */
+  --green-500: #22c55e;
+  --green-400: #4ade80; /* light accents */
+  --green-300: #86efac;
+  --green-200: #bbf7d0;
+  --green-100: #dcfce7;
+
+  /* Brand */
+  --primary-color: var(--green-600);
+  --primary-light: var(--green-400);
+  --primary-dark: var(--green-700);
+  --accent-color: var(--green-500);
+  --accent-light: var(--green-300);
+
+  /* Backgrounds (light default) */
+  --bg-primary: var(--site-bg);
+  --bg-secondary: var(--site-bg);
+  --bg-tertiary: #f3f4f6;
+  --bg-navbar: #64748b; /* medium gray */
+  --bg-navbar-hover: #475569;
+  --bg-card: #ffffff; /* white components */
+  --bg-hero: linear-gradient(135deg, var(--green-100) 0%, var(--green-300) 100%);
+
+  /* Text */
+  --text-primary: #1f2937;
+  --text-secondary: #4b5563;
+  --text-light: #6b7280;
+  --text-muted: #9ca3af;
+  --text-white: #ffffff;
+  --text-navbar: #f8fafb;
+  --text-navbar-hover: #ffffff;
+
+  /* Borders */
+  --border-color: #e5e7eb;
+  --border-light: #f3f4f6;
+  --border-dark: #d1d5db;
+
+  /* Status */
+  --success-color: var(--green-600);
+  --warning-color: #f59e0b;
+  --danger-color: #ef4444;
+  --info-color: #06b6d4;
+
+  /* Shadows tuned to green-gray */
+  --shadow-light: 0 2px 8px rgba(22,163,74,0.10);
+  --shadow-medium: 0 8px 24px rgba(22,163,74,0.18);
+  --shadow-heavy: 0 16px 40px rgba(22,163,74,0.24);
+  --shadow-colored: 0 8px 24px rgba(34,197,94,0.25);
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-xxl: 3rem;
+
+  /* Typography */
+  --font-xs: 0.75rem;
+  --font-sm: 0.875rem;
+  --font-md: 1rem;
+  --font-lg: 1.125rem;
+  --font-xl: 1.25rem;
+  --font-xxl: 1.5rem;
+  --font-xxxl: 2rem;
+
+  /* Font Weights */
+  --weight-light: 300;
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Radii */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+}
+
+/* Optional Light Mode (if needed) */
+[data-theme="light"] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
+  --bg-tertiary: #f3f4f6;
+  --bg-navbar: #64748b;
+  --bg-navbar-hover: #475569;
+  --bg-card: #ffffff;
+
+  --text-primary: #1f2937;
+  --text-secondary: #4b5563;
+  --text-light: #6b7280;
+  --text-muted: #9ca3af;
+  --text-navbar: #f8fafb;
+  --text-navbar-hover: #ffffff;
+
+  --border-color: #e5e7eb;
+  --border-light: #f3f4f6;
+  --border-dark: #d1d5db;
+}
+
+/* Dark Mode */
+[data-theme="dark"] {
+  /* Backgrounds */
+  --bg-primary: #0f172a;        /* slate-900 */
+  --bg-secondary: #111827;      /* gray-900 */
+  --bg-tertiary: #1f2937;       /* gray-800 */
+  --bg-navbar: #1f2937;         /* dark gray */
+  --bg-navbar-hover: #111827;
+  --bg-card: #111827;           /* panels */
+  --bg-hero: linear-gradient(135deg, #064e3b 0%, #065f46 100%);
+
+  /* Text */
+  --text-primary: #e5e7eb;      /* gray-200 */
+  --text-secondary: #cbd5e1;    /* slate-300 */
+  --text-light: #94a3b8;        /* slate-400 */
+  --text-muted: #64748b;        /* slate-500 */
+  --text-white: #ffffff;
+  --text-navbar: #f8fafc;
+  --text-navbar-hover: #ffffff;
+
+  /* Borders */
+  --border-color: #334155;      /* slate-700 */
+  --border-light: #1f2937;      /* slate-800 */
+  --border-dark: #475569;       /* slate-600 */
+
+  /* Greens (unchanged hues work well on dark) */
+  --primary-color: var(--green-500);
+  --primary-light: var(--green-400);
+  --primary-dark: var(--green-700);
+  --accent-color: var(--green-400);
+  --accent-light: var(--green-300);
+
+  /* Shadows tuned for dark */
+  --shadow-light: 0 2px 8px rgba(0,0,0,0.35);
+  --shadow-medium: 0 8px 24px rgba(0,0,0,0.45);
+  --shadow-heavy: 0 16px 40px rgba(0,0,0,0.6);
+  --shadow-colored: 0 8px 24px rgba(34,197,94,0.35);
+}
