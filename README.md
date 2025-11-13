@@ -16,7 +16,7 @@ A modern, beginner-friendly full-stack e-commerce website built with React and F
 
 ### Prerequisites
 - Python 3.8+
-- Node.js 14+
+- React.js
 - npm or yarn
 
 ### Backend Setup
